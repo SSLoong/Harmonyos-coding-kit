@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Cursor
+.cursor/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# HarmonyOS / DevEco 常见构建产物
+entry/build/
+.hvigor/
+oh_modules/
+local.properties
+build/
+.cxx/
+*.hap
+*.app
