@@ -10,7 +10,7 @@
 
 这是一个**日更维护**的鸿蒙开发实践合集，沉淀与 AI（Cursor、Claude、GPT 等）协作完成 HarmonyOS / ArkTS / ArkUI 开发的工作流、提示词模板与最佳实践。
 
-本仓库目前为骨架阶段：目录与约定已就绪，具体工作流与示例由后续日更逐步补充。
+目录与约定已就绪。第一份工作流是 [ArkUI 多设备自适应布局](./workflows/arkui-adaptive-layout.md)；提示词、示例和原理文章继续随日更补充。
 
 ---
 
@@ -31,7 +31,7 @@ Harmonyos-coding-kit/
 
 ## 快速开始
 
-1. **浏览 workflows/**：找到匹配当前场景的工作流（内容将随日更补充）
+1. **浏览 workflows/**：从 [ArkUI 多设备自适应布局](./workflows/arkui-adaptive-layout.md) 开始
 2. **复制 prompts/**：拿到可直接使用的提示词片段
 3. **套用 templates/**：在项目里配置 AGENTS.md 等协作约定
 4. **看 docs/**：理解上下文工程、验证标准前置等核心理念
@@ -43,6 +43,14 @@ Harmonyos-coding-kit/
 | [templates/](./templates/) | 配置模板 | 配置新项目 AI 环境 |
 | [examples/](./examples/) | 代码示例 | 学习上下文设计 |
 | [docs/](./docs/) | 设计文档 | 深入理解原则 |
+
+---
+
+## 工作流
+
+| 工作流 | 说明 |
+|--------|------|
+| [ArkUI 多设备自适应布局](./workflows/arkui-adaptive-layout.md) | 断点、栅格、自适应与响应式能力，以及给编码 Agent 的上下文、验证和验收 |
 
 ---
 
