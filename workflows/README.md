@@ -7,5 +7,6 @@
 | 工作流 | 说明 |
 |--------|------|
 | [ArkUI 多设备自适应布局](./arkui-adaptive-layout.md) | 面向 AI 辅助完成 ArkUI 多设备自适应布局，覆盖断点、栅格、自适应/响应式能力、上下文、验证和验收 |
+| [ArkTS 状态管理 V1 与 V2 的选用与混用边界](./arkts-state-management-v1-v2.md) | 面向 AI 辅助处理 ArkTS 状态管理，覆盖 V1/V2 版本判断、装饰器对照、混用规则、给 Agent 的提示和验收 |
 
 欢迎通过 Issue 提议下一个场景。

@@ -51,6 +51,7 @@ Harmonyos-coding-kit/
 | 工作流 | 说明 |
 |--------|------|
 | [ArkUI 多设备自适应布局](./workflows/arkui-adaptive-layout.md) | 断点、栅格、自适应与响应式能力，以及给编码 Agent 的上下文、验证和验收 |
+| [ArkTS 状态管理 V1 与 V2 的选用与混用边界](./workflows/arkts-state-management-v1-v2.md) | V1/V2 版本判断、装饰器对照、V1 与 V2 混用规则，以及给编码 Agent 的上下文和验收 |
 
 ---
 
