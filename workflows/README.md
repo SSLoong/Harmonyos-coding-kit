@@ -10,5 +10,6 @@
 | [ArkTS 状态管理 V1 与 V2 的选用与混用边界](./arkts-state-management-v1-v2.md) | 面向 AI 辅助处理 ArkTS 状态管理，覆盖 V1/V2 版本判断、装饰器对照、混用规则、给 Agent 的提示和验收 |
 | [ArkUI 组件导航（Navigation）与系统路由表](./arkui-navigation-routing.md) | 面向 AI 辅助从 `@ohos.router` 切换到 `Navigation`，或新页面接入系统路由表；覆盖栈操作对照、生命周期迁移、给 Agent 的提示和验收 |
 | [ArkTS 多线程并发：TaskPool、Worker 与 @Sendable 的选用边界](./arkts-concurrency-taskpool-worker.md) | 面向 AI 辅助处理 ArkTS 多线程并发，覆盖 TaskPool/Worker 选型、@Concurrent/@Sendable 约束、给 Agent 的提示和验收 |
+| [Stage 模型模块化：HAP、HSP 与 HAR 的选型与依赖边界](./stage-modularization-hap-hsp-har.md) | 面向 AI 辅助处理 Stage 模型模块化，覆盖 HAP/HSP/HAR 选型、依赖与资源红线、版本能力边界、给 Agent 的提示和验收 |
 
 欢迎通过 Issue 提议下一个场景。
