@@ -10,7 +10,7 @@
 
 这是一个**日更维护**的鸿蒙开发实践合集，沉淀与 AI（Cursor、Claude、GPT 等）协作完成 HarmonyOS / ArkTS / ArkUI 开发的工作流、提示词模板与最佳实践。
 
-目录与约定已就绪，已沉淀自适应布局、状态管理、组件导航、多线程并发、工程模块化、应用数据持久化等端到端工作流（见下方「工作流」）；提示词、示例和原理文章继续随日更补充。
+目录与约定已就绪，已沉淀自适应布局、状态管理、组件导航、多线程并发、工程模块化、应用数据持久化、长列表渲染与组件复用等端到端工作流（见下方「工作流」）；提示词、示例和原理文章继续随日更补充。
 
 ---
 
@@ -56,6 +56,7 @@ Harmonyos-coding-kit/
 | [ArkTS 多线程并发：TaskPool、Worker 与 @Sendable 的选用边界](./workflows/arkts-concurrency-taskpool-worker.md) | TaskPool/Worker 选型、@Concurrent/@Sendable 约束与监听生命周期，以及给编码 Agent 的上下文和验收 |
 | [Stage 模型模块化：HAP、HSP 与 HAR 的选型与依赖边界](./workflows/stage-modularization-hap-hsp-har.md) | HAP/HSP/HAR 选型、依赖与资源红线、版本能力边界，以及给编码 Agent 的上下文和验收 |
 | [应用数据持久化：PersistentStorage、Preferences、键值型数据库与关系型数据库的选用边界](./workflows/data-persistence-preferences-kv-rdb.md) | PersistentStorage / Preferences / KV-Store / RDB 选型、落盘与线程进程边界，以及给编码 Agent 的上下文和验收 |
+| [ArkUI 长列表渲染与组件复用：ForEach、LazyForEach、Repeat 与 @Reusable / @ReusableV2 的选用边界](./workflows/arkui-list-rendering-reuse.md) | ForEach / LazyForEach / Repeat 选型、@Reusable / @ReusableV2 边界，以及给编码 Agent 的上下文和验收 |
 
 ---
 

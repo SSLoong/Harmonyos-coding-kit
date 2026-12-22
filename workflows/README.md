@@ -12,5 +12,6 @@
 | [ArkTS 多线程并发：TaskPool、Worker 与 @Sendable 的选用边界](./arkts-concurrency-taskpool-worker.md) | 面向 AI 辅助处理 ArkTS 多线程并发，覆盖 TaskPool/Worker 选型、@Concurrent/@Sendable 约束、给 Agent 的提示和验收 |
 | [Stage 模型模块化：HAP、HSP 与 HAR 的选型与依赖边界](./stage-modularization-hap-hsp-har.md) | 面向 AI 辅助处理 Stage 模型模块化，覆盖 HAP/HSP/HAR 选型、依赖与资源红线、版本能力边界、给 Agent 的提示和验收 |
 | [应用数据持久化：PersistentStorage、Preferences、键值型数据库与关系型数据库的选用边界](./data-persistence-preferences-kv-rdb.md) | 面向 AI 辅助处理应用数据持久化，覆盖 PersistentStorage / Preferences / KV-Store / RDB 选型、落盘与线程进程边界、给 Agent 的提示和验收 |
+| [ArkUI 长列表渲染与组件复用：ForEach、LazyForEach、Repeat 与 @Reusable / @ReusableV2 的选用边界](./arkui-list-rendering-reuse.md) | 面向 AI 辅助处理 ArkUI 长列表，覆盖 ForEach / LazyForEach / Repeat 选型、@Reusable / @ReusableV2 边界、给 Agent 的提示和验收 |
 
 欢迎通过 Issue 提议下一个场景。
