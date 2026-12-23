@@ -13,5 +13,6 @@
 | [Stage 模型模块化：HAP、HSP 与 HAR 的选型与依赖边界](./stage-modularization-hap-hsp-har.md) | 面向 AI 辅助处理 Stage 模型模块化，覆盖 HAP/HSP/HAR 选型、依赖与资源红线、版本能力边界、给 Agent 的提示和验收 |
 | [应用数据持久化：PersistentStorage、Preferences、键值型数据库与关系型数据库的选用边界](./data-persistence-preferences-kv-rdb.md) | 面向 AI 辅助处理应用数据持久化，覆盖 PersistentStorage / Preferences / KV-Store / RDB 选型、落盘与线程进程边界、给 Agent 的提示和验收 |
 | [ArkUI 长列表渲染与组件复用：ForEach、LazyForEach、Repeat 与 @Reusable / @ReusableV2 的选用边界](./arkui-list-rendering-reuse.md) | 面向 AI 辅助处理 ArkUI 长列表，覆盖 ForEach / LazyForEach / Repeat 选型、@Reusable / @ReusableV2 边界、给 Agent 的提示和验收 |
+| [HarmonyOS 应用权限申请：system_grant 与 user_grant](./app-permissions-system-user-grant.md) | 面向 AI 辅助处理应用权限，覆盖 module.json5 声明、checkAccessToken / requestPermissionsFromUser、拒绝后设置引导与 requestPermissionOnSetting、给 Agent 的提示和验收 |
 
 欢迎通过 Issue 提议下一个场景。
