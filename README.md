@@ -10,7 +10,7 @@
 
 这是一个**日更维护**的鸿蒙开发实践合集，沉淀与 AI（Cursor、Claude、GPT 等）协作完成 HarmonyOS / ArkTS / ArkUI 开发的工作流、提示词模板与最佳实践。
 
-目录与约定已就绪，已沉淀自适应布局、状态管理、组件导航、多线程并发、工程模块化、应用数据持久化、长列表渲染与组件复用、权限申请、后台任务管理等端到端工作流（见下方「工作流」）；提示词、示例和原理文章继续随日更补充。
+目录与约定已就绪，已沉淀自适应布局、状态管理、组件导航、多线程并发、工程模块化、应用数据持久化、长列表渲染与组件复用、权限申请、后台任务管理、自动化测试与验收等端到端工作流（见下方「工作流」）；提示词、示例和原理文章继续随日更补充。
 
 ---
 
@@ -59,6 +59,7 @@ Harmonyos-coding-kit/
 | [ArkUI 长列表渲染与组件复用：ForEach、LazyForEach、Repeat 与 @Reusable / @ReusableV2 的选用边界](./workflows/arkui-list-rendering-reuse.md) | ForEach / LazyForEach / Repeat 选型、@Reusable / @ReusableV2 边界，以及给编码 Agent 的上下文和验收 |
 | [HarmonyOS 应用权限申请：system_grant 与 user_grant](./workflows/app-permissions-system-user-grant.md) | module.json5 声明、运行时检查与动态申请、用户拒绝后的二次引导，以及给编码 Agent 的上下文和验收 |
 | [HarmonyOS 后台任务管理：短时、长时、延迟任务与代理提醒](./workflows/background-tasks-transient-continuous-deferred-reminder.md) | Transient / Continuous / WorkScheduler / Agent Reminder 选型、配额与生命周期红线，以及给编码 Agent 的上下文和验收 |
+| [HarmonyOS 自动化测试与验收：Local Test、Instrument Test、Mock 与 UITest](./workflows/testing-hypium-local-instrument-uitest.md) | Local / Instrument / Mock / UITest 分层选型、CLI 与 Linux 限制、权限表述边界，以及给编码 Agent 的上下文和验收 |
 
 ---
 
