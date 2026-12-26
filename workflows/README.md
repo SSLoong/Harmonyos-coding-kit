@@ -14,6 +14,7 @@
 | [应用数据持久化：PersistentStorage、Preferences、键值型数据库与关系型数据库的选用边界](./data-persistence-preferences-kv-rdb.md) | 面向 AI 辅助处理应用数据持久化，覆盖 PersistentStorage / Preferences / KV-Store / RDB 选型、落盘与线程进程边界、给 Agent 的提示和验收 |
 | [ArkUI 长列表渲染与组件复用：ForEach、LazyForEach、Repeat 与 @Reusable / @ReusableV2 的选用边界](./arkui-list-rendering-reuse.md) | 面向 AI 辅助处理 ArkUI 长列表，覆盖 ForEach / LazyForEach / Repeat 选型、@Reusable / @ReusableV2 边界、给 Agent 的提示和验收 |
 | [HarmonyOS 应用权限申请：system_grant 与 user_grant](./app-permissions-system-user-grant.md) | 面向 AI 辅助处理应用权限，覆盖 module.json5 声明、checkAccessToken / requestPermissionsFromUser、拒绝后设置引导与 requestPermissionOnSetting、给 Agent 的提示和验收 |
+| [应用文件访问：应用沙箱目录、用户文件与 FilePicker / PhotoViewPicker 选用边界](./file-access-sandbox-user-files-pickers.md) | 面向 AI 辅助处理应用与用户文件访问，覆盖沙箱目录、Picker 选型、URI 与持久化授权、给 Agent 的提示和验收 |
 | [HarmonyOS 后台任务管理：短时、长时、延迟任务与代理提醒](./background-tasks-transient-continuous-deferred-reminder.md) | 面向 AI 辅助处理后台任务，覆盖 Transient / Continuous / WorkScheduler / Agent Reminder 选型、配额与生命周期、给 Agent 的提示和验收 |
 | [HarmonyOS 自动化测试与验收：Local Test、Instrument Test、Mock 与 UITest](./testing-hypium-local-instrument-uitest.md) | 面向 AI 辅助处理自动化测试，覆盖 Local / Instrument / Mock / UITest 分层选型、CLI 与 Linux 限制、给 Agent 的提示和验收 |
 
