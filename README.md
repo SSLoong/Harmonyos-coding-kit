@@ -10,7 +10,7 @@
 
 这是一个**日更维护**的鸿蒙开发实践合集，沉淀与 AI（Cursor、Claude、GPT 等）协作完成 HarmonyOS / ArkTS / ArkUI 开发的工作流、提示词模板与最佳实践。
 
-目录与约定已就绪，已沉淀自适应布局、状态管理、组件导航、多线程并发、工程模块化、应用数据持久化、长列表渲染与组件复用、权限申请、应用文件访问与 Picker 选型、后台任务管理、自动化测试与验收等端到端工作流（见下方「工作流」）；提示词、示例和原理文章继续随日更补充。
+目录与约定已就绪，已沉淀自适应布局、状态管理、组件导航、UIAbility 生命周期与 Want 启动、多线程并发、工程模块化、应用数据持久化、长列表渲染与组件复用、权限申请、应用文件访问与 Picker 选型、后台任务管理、自动化测试与验收等端到端工作流（见下方「工作流」）；提示词、示例和原理文章继续随日更补充。
 
 ---
 
@@ -53,6 +53,7 @@ Harmonyos-coding-kit/
 | [ArkUI 多设备自适应布局](./workflows/arkui-adaptive-layout.md) | 断点、栅格、自适应与响应式能力，以及给编码 Agent 的上下文、验证和验收 |
 | [ArkTS 状态管理 V1 与 V2 的选用与混用边界](./workflows/arkts-state-management-v1-v2.md) | V1/V2 版本判断、装饰器对照、V1 与 V2 混用规则，以及给编码 Agent 的上下文和验收 |
 | [ArkUI 组件导航（Navigation）与系统路由表](./workflows/arkui-navigation-routing.md) | 从 `@ohos.router` 迁到 `Navigation`、系统路由表接入、栈操作与生命周期对照，以及给编码 Agent 的上下文和验收 |
+| [UIAbility 生命周期与 Want：冷启动、热启动、onNewWant 与页面路由边界](./workflows/uiability-lifecycle-want.md) | launchType 与生命周期回调、Want 传参与 singleton 复用，以及与 Navigation 的分工，以及给编码 Agent 的上下文和验收 |
 | [ArkTS 多线程并发：TaskPool、Worker 与 @Sendable 的选用边界](./workflows/arkts-concurrency-taskpool-worker.md) | TaskPool/Worker 选型、@Concurrent/@Sendable 约束与监听生命周期，以及给编码 Agent 的上下文和验收 |
 | [Stage 模型模块化：HAP、HSP 与 HAR 的选型与依赖边界](./workflows/stage-modularization-hap-hsp-har.md) | HAP/HSP/HAR 选型、依赖与资源红线、版本能力边界，以及给编码 Agent 的上下文和验收 |
 | [应用数据持久化：PersistentStorage、Preferences、键值型数据库与关系型数据库的选用边界](./workflows/data-persistence-preferences-kv-rdb.md) | PersistentStorage / Preferences / KV-Store / RDB 选型、落盘与线程进程边界，以及给编码 Agent 的上下文和验收 |
