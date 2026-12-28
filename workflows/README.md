@@ -18,5 +18,6 @@
 | [应用文件访问：应用沙箱目录、用户文件与 FilePicker / PhotoViewPicker 选用边界](./file-access-sandbox-user-files-pickers.md) | 面向 AI 辅助处理应用与用户文件访问，覆盖沙箱目录、Picker 选型、URI 与持久化授权、给 Agent 的提示和验收 |
 | [HarmonyOS 后台任务管理：短时、长时、延迟任务与代理提醒](./background-tasks-transient-continuous-deferred-reminder.md) | 面向 AI 辅助处理后台任务，覆盖 Transient / Continuous / WorkScheduler / Agent Reminder 选型、配额与生命周期、给 Agent 的提示和验收 |
 | [HarmonyOS 自动化测试与验收：Local Test、Instrument Test、Mock 与 UITest](./testing-hypium-local-instrument-uitest.md) | 面向 AI 辅助处理自动化测试，覆盖 Local / Instrument / Mock / UITest 分层选型、CLI 与 Linux 限制、给 Agent 的提示和验收 |
+| [服务卡片 Form Kit：ArkTS 卡片生命周期、刷新与点击跳转边界](./form-kit-arkts-widget.md) | 面向 AI 辅助开发服务卡片，覆盖动态 / 静态 / 互动卡片、FormExtensionAbility 生命周期、主动与被动刷新、router / message / call 边界、给 Agent 的提示和验收 |
 
 欢迎通过 Issue 提议下一个场景。
